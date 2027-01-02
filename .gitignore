@@ -16,3 +16,6 @@ Thumbs.db
 
 # Environment variables for API keys
 .env
+
+# Unused code
+Unused Code/*
